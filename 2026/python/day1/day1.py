@@ -19,4 +19,7 @@ for datum in data:
 sort_dict = dict(sorted(ids.items(), key=lambda item: item[1], reverse=True))
 vals = [item[0] for item in sort_dict.items()]
 p = math.prod(vals[0:3])
-print("product:", p)
+m = math.prod(vals[-3:])
+print(m)
+print("most frequent product:", p)
+print("least frequent product:", m)
